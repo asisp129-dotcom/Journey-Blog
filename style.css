@@ -429,3 +429,14 @@ footer p {
     color: #444;
     overflow-wrap: anywhere;
 }
+.author-name {
+  margin-top: 8px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: #334155;
+}
+
+.author-name strong {
+  font-weight: 800;
+  color: #0f172a;
+}
