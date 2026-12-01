@@ -440,3 +440,87 @@ footer p {
   font-weight: 800;
   color: #0f172a;
 }
+/* Back to Top Button */
+#backToTop {
+    display: flex ;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    z-index: 999;
+
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    border-radius: 50%;
+    background: #333;
+    color: white;
+
+    font-size: 24px;
+    text-decoration: none;
+    cursor: pointer;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+    line height: 1;
+    padding: 0;
+}
+
+#backToTop:hover {
+    background: #555;
+    transform: translateY(-3px);
+}
+/* OJT Photo Gallery */
+.ojt-gallery {
+    margin-top: 40px;
+    padding: 20px 0;
+}
+
+.ojt-gallery h2 {
+    margin-bottom: 10px;
+}
+
+.ojt-gallery p {
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 15px;
+}
+
+.gallery-item {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    font-size: 30px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 900px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+}
