@@ -8,9 +8,11 @@ My Journey Blog is a personal website that documents my journey as a Computer Sc
 - About Me page
 - First Year to Fourth Year journey pages
 - OJT Experience page
+- OJT Gallery Photos
 - Contact page
 - Responsive design for desktop and mobile devices
 - Navigation menu connecting the website pages
+- Back to Top
 
 ## Technologies Used
 - HTML5
